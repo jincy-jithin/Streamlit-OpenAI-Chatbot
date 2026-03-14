@@ -1,0 +1,16 @@
+[project]
+name = "rag-ollama-streamlit"
+version = "0.1.0"
+description = "Local RAG chatbot using LangChain, Ollama, Chroma, and Streamlit"
+readme = "README.md"
+requires-python = ">=3.11,<3.12"
+
+dependencies = [
+    "streamlit>=1.35.0",
+    "langchain>=0.3.0",
+    "langchain-core>=0.3.0",
+    "langchain-community>=0.3.0",
+    "langchain-text-splitters>=0.3.0",
+    "openai>=2.28.0",
+    "langchain-openai>=1.1.11",
+]
