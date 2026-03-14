@@ -2,7 +2,7 @@ import streamlit as st
 from langchain_openai import ChatOpenAI
 from langchain_core.messages import HumanMessage, AIMessage
 
-st.title("🤖 ChatGPT Style Chatbot")
+st.title("ChatGPT Style Chatbot")
 
 openai_api_key = st.sidebar.text_input("OpenAI API Key", type="password")
 
@@ -27,7 +27,8 @@ if prompt:
     st.session_state.messages.append(
         {"role": "user", "content": prompt}
     )
-
+    
+    # Basic API key validation (safe even if openai_api_key is empty)
     if not openai_api_key.startswith("sk-"):
         st.warning("Please enter your OpenAI API key")
         st.stop()
